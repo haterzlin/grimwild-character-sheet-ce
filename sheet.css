@@ -119,9 +119,13 @@ ul {
 
 .sheet-stack {
   display: grid;
-  grid-template-rows: 0.8fr 1.2fr;
+  grid-template-rows: 1.2fr 0.8fr;
   gap: var(--panel-gap);
   min-height: 0;
+}
+
+.bonds-panel {
+  grid-column: 1 / -1;
 }
 
 .bottom-row {
@@ -642,40 +646,6 @@ ul {
 
 .spark-panel > div > ul li + li {
   margin-top: 1.5mm;
-}
-
-.sheet-stack:last-child {
-  grid-template-rows: 0.9fr 1.1fr;
-}
-
-.vantage-panel > div {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  background: var(--panel-fill);
-}
-
-.vantage-panel > div > div {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: var(--panel-gap);
-  padding: var(--tight-gap) var(--title-pad-x);
-  font-size: 9pt;
-}
-
-.vantage-panel > div > div + div {
-  border-top: 1px solid var(--line);
-}
-
-.vantage-panel > div > div > p:first-child {
-  font-weight: 700;
-  font-variant-caps: small-caps;
-}
-
-.vantage-panel > div > div > p:last-child {
-  font-style: italic;
 }
 
 .experience-panel {
